@@ -1,6 +1,6 @@
 <div align="center">
 
-![OMUNG OS Banner](https://github.com/Masriyan/OMUNG-OS/raw/main/Assets/BANNER.png)
+![OMUNG OS Banner](Assets/BANNER.png)
 
 <br/>
 
@@ -39,6 +39,19 @@ OMUNG is designed to be:
 - **Feature-complete** — real apps, virtual filesystem, drag & drop, and more
 
 > *"An entire desktop OS in a single HTML file."*
+
+---
+
+## 📸 Screenshots
+
+<div align="center">
+  <img src="Assets/1.png" width="48%">
+  <img src="Assets/2.png" width="48%">
+  <img src="Assets/3.png" width="48%">
+  <img src="Assets/4.png" width="48%">
+  <img src="Assets/5.png" width="48%">
+  <img src="Assets/6.png" width="48%">
+</div>
 
 ---
 
